@@ -1,4 +1,4 @@
-## Wiki dei Comandi per la Gestione dell'Hardware in Linux
+## 1.Wiki dei Comandi per la Gestione dell'Hardware in Linux
 
 ### Indice dei Comandi
 1. **`ls`**
