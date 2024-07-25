@@ -4,7 +4,7 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 
 ## Indice
 
-1. [Comandi per la Gestione dell'Hardware](#01-comandi-per-la-gestione-dellhardware)
+1. [Comandi per la Gestione dell'Hardware](https://github.com/Vinz0087/lspciI.md/wiki/01.-Comandi-per-la-Gestione-dell'Hardware-in-Linux)
 2. [Bus di Messaggi in Linux](#02-bus-di-messaggi-in-linux)
 3. [Sequenza di Boot in Linux](#03-sequenza-di-boot-in-linux)
 4. [Sequenza di Boot in Linux: Esempio](#04-sequenza-di-boot-in-linux-esempio)
