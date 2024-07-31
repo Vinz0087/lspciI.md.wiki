@@ -21,9 +21,6 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 
 --------
 
-Certamente! Aggiungerò il comando `pwd` nella sezione appropriata dello schema.
-
-```markdown
 # Comandi Principali da Sistemista Linux
 
 | Categoria             | Comando      | Descrizione                                                    | Opzioni Principali                                                                                      |
