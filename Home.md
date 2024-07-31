@@ -99,7 +99,5 @@ Certamente! Aggiungerò il comando `pwd` nella sezione appropriata dello schema.
 |                       | `lsblk`      | Mostra le informazioni sui dispositivi a blocchi               | -                                                                                                       |
 ```
 
-Ora il comando `pwd` è incluso nella sezione "File e
 
- Directory".
 
