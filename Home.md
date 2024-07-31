@@ -23,6 +23,9 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 
 
 ```markdown
+Ecco lo schema completo aggiornato con i comandi aggiuntivi e le opzioni principali. 
+
+```markdown
 # Comandi Principali da Sistemista Linux
 
 | Categoria             | Comando      | Descrizione                                                    | Opzioni Principali                                                                                      |
@@ -32,6 +35,8 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 |                       | `ls -lart`   | Elenca i file e le directory ordinati per data in formato dettagliato | -                                                                                                       |
 |                       | `cd`         | Cambia directory                                               | -                                                                                                       |
 |                       | `pwd`        | Mostra il percorso della directory corrente                    | -                                                                                                       |
+|                       | `tree`       | Visualizza la struttura delle directory in forma ad albero     | -                                                                                                       |
+|                       | `stat`       | Mostra informazioni dettagliate su file e directory            | -                                                                                                       |
 |                       | `cp`         | Copia file o directory                                         | `-r` (ricorsivo), `-i` (interattivo)                                                                    |
 |                       | `mv`         | Sposta o rinomina file o directory                             | `-i` (interattivo), `-v` (verbose)                                                                      |
 |                       | `rm`         | Rimuove file o directory                                       | `-r` (ricorsivo), `-f` (forza)                                                                          |
@@ -44,9 +49,12 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 |                       | `less`       | Come `more`, ma con funzionalità aggiuntive                    | -                                                                                                       |
 |                       | `head`       | Mostra le prime righe di un file                               | `-n` (numero di righe)                                                                                  |
 |                       | `tail`       | Mostra le ultime righe di un file                              | `-n` (numero di righe), `-f` (seguire aggiornamenti)                                                    |
+|                       | `diff`       | Confronta file riga per riga                                  | -                                                                                                       |
 | **Permessi e Utenti** | `chmod`      | Cambia i permessi di file e directory                          | `-R` (ricorsivo)                                                                                        |
 |                       | `chown`      | Cambia il proprietario di file e directory                     | `-R` (ricorsivo)                                                                                        |
 |                       | `chgrp`      | Cambia il gruppo di file e directory                           | `-R` (ricorsivo)                                                                                        |
+|                       | `umask`      | Imposta i permessi predefiniti per i file e le directory        | -                                                                                                       |
+|                       | `id`         | Mostra l'ID dell'utente e del gruppo                           | -                                                                                                       |
 |                       | `sudo`       | Esegue un comando con privilegi di superutente                 | -                                                                                                       |
 |                       | `su`         | Cambia utente                                                 | `-` (imposta ambiente login)                                                                            |
 |                       | `useradd`    | Aggiunge un nuovo utente                                       | `-m` (crea home), `-s` (shell)                                                                          |
@@ -58,6 +66,8 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 | **Processi**          | `ps`         | Mostra i processi in esecuzione                                | `-e` (tutti), `-f` (completo)                                                                           |
 |                       | `top`        | Visualizza i processi in esecuzione in tempo reale             | -                                                                                                       |
 |                       | `htop`       | Come `top`, ma con interfaccia interattiva                     | -                                                                                                       |
+|                       | `pstree`     | Mostra i processi in esecuzione come un albero gerarchico      | -                                                                                                       |
+|                       | `watch`      | Esegue un comando periodicamente e mostra l'output             | `-n` (intervallo di tempo)                                                                             |
 |                       | `kill`       | Termina un processo                                            | `-9` (forza)                                                                                            |
 |                       | `killall`    | Termina tutti i processi con un dato nome                      | -                                                                                                       |
 |                       | `pkill`      | Termina processi per nome o altri attributi                    | -                                                                                                       |
@@ -68,6 +78,8 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 | **Pacchetti**         | `apt-get`    | Gestisce i pacchetti (installazione, aggiornamento, rimozione) | `install`, `update`, `remove`                                                                           |
 |                       | `apt-cache`  | Cerca pacchetti                                               | `search`, `show`                                                                                        |
 |                       | `dpkg`       | Gestisce pacchetti Debian                                     | `-i` (installa), `-r` (rimuove)                                                                         |
+|                       | `yum`        | Gestisce i pacchetti su sistemi basati su Red Hat              | `install`, `update`, `remove`                                                                           |
+|                       | `rpm`        | Gestisce pacchetti RPM                                        | `-i` (installa), `-e` (rimuove)                                                                         |
 | **Rete**              | `ifconfig`   | Configura le interfacce di rete                                | -                                                                                                       |
 |                       | `ip`         | Mostra o configura le interfacce di rete                       | `addr`, `link`, `route`                                                                                 |
 |                       | `ping`       | Verifica la connettività di rete                               | `-c` (conteggio)                                                                                        |
@@ -76,6 +88,8 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 |                       | `traceroute` | Mostra il percorso verso un host di rete                       | -                                                                                                       |
 |                       | `nslookup`   | Interroga il DNS per informazioni                              | -                                                                                                       |
 |                       | `dig`        | Interroga il DNS                                               | -                                                                                                       |
+|                       | `hostname`   | Mostra o imposta il nome dell'host                             | `-f` (fully qualified)                                                                                 |
+|                       | `route`      | Mostra o modifica la tabella di routing IP                     | -                                                                                                       |
 |                       | `scp`        | Copia file tra host in rete in modo sicuro                     | `-r` (ricorsivo), `-P` (porta)                                                                          |
 |                       | `sftp`       | Trasferisce file tramite FTP sicuro                            | -                                                                                                       |
 |                       | `curl`       | Trasferisce dati da o verso un server                          | `-O` (salva file), `-L` (segue redirect)                                                                |
@@ -84,16 +98,4 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 |                       | `du`         | Mostra l'uso dello spazio per directory                        | `-h` (leggibile), `-s` (sommario)                                                                       |
 |                       | `free`       | Mostra l'uso della memoria                                     | `-h` (leggibile)                                                                                        |
 |                       | `uptime`     | Mostra da quanto tempo il sistema è attivo                     | -                                                                                                       |
-|                       | `dmesg`      | Mostra i messaggi del kernel                                   | -                                                                                                       |
-|                       | `journalctl` | Mostra i log del sistema                                       | `-xe` (dettagliato), `-f` (segui)                                                                       |
-|                       | `systemctl`  | Gestisce i servizi e i target del sistema                      | `start`, `stop`, `restart`, `status`                                                                    |
-|                       | `crontab`    | Modifica i compiti pianificati                                 | `-e` (modifica), `-l` (lista)                                                                           |
-|                       | `tar`        | Archivia file                                                  | `-cvf` (crea), `-xvf` (estrae)                                                                          |
-|                       | `gzip`       | Comprimi file                                                  | -                                                                                                       |
-|                       | `unzip`      | Estrai file compressi                                          | -                                                                                                       |
-| **Dischi**            | `fdisk`      | Gestisce le partizioni del disco                               | `-l` (elenca partizioni)                                                                                |
-|                       | `mkfs`       | Crea un filesystem su una partizione                           | -                                                                                                       |
-|                       | `mount`      | Monta un filesystem                                            | -                                                                                                       |
-|                       | `umount`     | Smonta un filesystem                                           | -                                                                                                       |
-|                       | `lsblk`      | Mostra le informazioni sui dispositivi a blocchi               | -                                                                                                       |
-```
+|                       | `dmesg`      | Mostra i messaggi del kernel                                   | -
