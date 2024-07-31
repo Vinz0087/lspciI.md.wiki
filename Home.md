@@ -21,6 +21,8 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 
 --------
 
+
+```markdown
 # Comandi Principali da Sistemista Linux
 
 | Categoria             | Comando      | Descrizione                                                    | Opzioni Principali                                                                                      |
@@ -95,6 +97,3 @@ Benvenuto! Questo è l'indice dei contenuti disponibili:
 |                       | `umount`     | Smonta un filesystem                                           | -                                                                                                       |
 |                       | `lsblk`      | Mostra le informazioni sui dispositivi a blocchi               | -                                                                                                       |
 ```
-
-
-
